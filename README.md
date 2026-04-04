@@ -36,6 +36,10 @@ At first, I made an identical copy, where all the traces matched those of the PC
 want to make any drastic changes. I added mounting holes for the four corners of the board as well as mounting holes at the top of the board for the heatsink, to which the four TO-3 output transistors attach. Also, I'm careful to ensure
 the pads for Q19, Q18, Q20, and Q21 (the big TO-3's) are on the bottom of the board only. I don't want any short circuits. 
 
-I sent the Gerber files off for manufacturing today.
+After assembly, the amp looks like this.
+![amp_front](https://github.com/user-attachments/assets/0ac4d140-849a-4bfd-82fc-a6960ff5ca18)
 
-To be continued...
+![amp_back](https://github.com/user-attachments/assets/5d2d50e3-93b5-4d62-8560-371d42c74be8)
+
+![amp_inside_topview](https://github.com/user-attachments/assets/8f836e61-7ebd-47ef-bc0c-752a355b3f97)
+
